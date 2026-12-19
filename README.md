@@ -2,7 +2,7 @@
 *** BROKEN! ***
 ===============
 
-Since v. 16.x.x.x, splats are totally hidden inside internal Quest memory (probably in android/data/data or inside private folder of the app) and not accessible in any way, and links to the  server which hosts them are even deleted by the app in its internal logs!
+Since v. 16.x.x.x, splats are totally hidden inside internal Quest memory (probably in /android/data/data/com.meta.HyperscapeHmdCapture of internal storage) and not accessible in any way, and links to the  server which hosts them are even deleted by the app in its internal logs!
 
 -------------------
 
