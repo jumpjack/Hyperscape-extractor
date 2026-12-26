@@ -1,4 +1,15 @@
-===============
+# New method
+
+Reported working on latest and last version of Hyperscape, 17.0.0.262 , not tested by me:
+
+https://www.reddit.com/r/GaussianSplatting/comments/1tnkj5f/comment/ph77byl/
+
+Method requires rooting Quest3, so **be careful** because you could brick it forever!
+
+
+# Old method
+
+
 *** BROKEN! ***
 ===============
 
