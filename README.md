@@ -4,7 +4,21 @@ Reported working on latest and last version of Hyperscape, 17.0.0.262 , not test
 
 https://www.reddit.com/r/GaussianSplatting/comments/1tnkj5f/comment/ph77byl/
 
-Method requires rooting Quest3, so **be careful** because you could brick it forever!
+Method requires [rooting Quest3](https://github.com/Lumince/singularity), so **be careful** because you could brick it forever!
+
+## Warnings reported in the method
+- SPZ files have strange format: "Hyperscape-specific rotation and color encoding (0x0C)"
+- Tested on Quest3 version:
+   - System incremental build: 52433670036000520
+   - Build ID: UP1A.231005.007.A1
+- Successful rooting causes a soft reboot; do not try to root again after that.
+- Avoid writing directly to partitions; just "play" only with Hyperscape folders, not with system folders.
+- Make sure the computer-side Frida version matches the device’s Frida server
+- Open Hyperscape before running the capture scripts, because its  native library must already be loaded.
+- Before rooting, turn on the internet kill switch (along with enable on boot for it) in AIO Tweaks [What does this mean?!?]
+- If you get a black screen after root, and you had magisk modules installed before using Fugu, run this command on PC with root shell. This is nothing to worry about. Its just a magisk hiccup:
+
+  adb shell su -c "magisk --remove-modules"
 
 
 # Old method
