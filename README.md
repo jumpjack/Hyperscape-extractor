@@ -69,3 +69,21 @@ Besides the SPZ files there are many other files and data inside the raw file, y
 - Splat editor: [https://superspl.at/editor](https://superspl.at/editor)
 - Splat viewer: [https://www.wakufactory.jp/wxr/splats/splatview.html](https://www.wakufactory.jp/wxr/splats/splatview.html)
 
+----------------
+
+# Historical timeline
+
+- **May 25, 2026 — Initial investigation:** The original Reddit post discusses the Hyperscape app folder (`Android/data/com.meta.HyperscapeHmdCapture`) and attempts to locate downloaded or cached splats.  
+  [Original Reddit thread](https://www.reddit.com/r/GaussianSplatting/comments/1tnkj5f/extracting_meta_hyperscape_gaussian_splats_from/)
+
+- **June 2, 2026 — Container format identified:** Users investigated the downloaded file and identified an SPZ chunk inside the container. One report identified the SPZ chunk's start offset at `0x010c` and the next chunk offset at `0x012c`.  
+  [Stack Overflow discussion](https://stackoverflow.com/questions/79874128/how-to-open-convert-a-gaussian-splatting-file-of-unknown-type)
+
+- **June 3, 2026 — SPZ extraction demonstrated:** A sample file and extraction tool became available, demonstrating how to extract SPZ data from the container.  
+  [Sample file](https://github.com/jumpjack/Hyperscape-extractor/tree/main/splats/001) · [Online extractor](https://jumpjack.github.io/Hyperscape-extractor/splat-extractor-google.html)
+
+- **October 16, 2026 — Frida memory capture:** A new approach was documented using root access and Frida, capturing model data directly from the Hyperscape process memory.  
+  [Reddit comment — Frida method](https://www.reddit.com/r/GaussianSplatting/comments/1tnkj5f/comment/ph77byl/)
+
+# Open question: 
+Is the SPZ file only accessible in the Hyperscape process memory, or is it also stored somewhere on the Quest's filesystem, possibly under `/android/data/com.meta.HyperscapeHmdCapture`? This is still an [open question raised by jumpjack](https://github.com/jumpjack/Hyperscape-extractor/pull/2#issuecomment-8098277159).
