@@ -6,6 +6,28 @@ https://www.reddit.com/r/GaussianSplatting/comments/1tnkj5f/comment/ph77byl/
 
 Method requires [rooting Quest3](https://github.com/Lumince/singularity), so **be careful** because you could brick it forever!
 
+### Rooting  (NOT TESTED!)
+
+- Enable developer mode/ADB access on the headset
+- Connect the headset to PC with USB cable (accept the debugging prompt on the headset)
+- Check if your Quest is compatible by using these commands from DOS window; System incremental build must be equal or lower than **52433670036000520**:
+  - adb devices
+  - adb shell getprop ro.build.version.incremental
+  - adb shell getprop ro.build.display.id
+  - adb shell getprop ro.build.version.release
+- If version is ok, go on to next steps:
+- Download [Singularity](https://github.com/Lumince/singularity) on PC
+- Install Singularity from PC to headset with:
+   - **adb install -g Singularity.apk**
+- Follow the app’s Wireless ADB setup
+- Press Root Now; According to the project instructions, successful rooting causes a soft reboot; **do not try to root again after that**.
+  
+After rooting you should be able to access the super-secret folder /android/data/data/com.meta.HyperscapeHmdCapture , which should contain SPZ files of your splats.
+
+### Grabbing splats from RAM
+
+(see original description)
+
 ## Warnings reported in the method
 - SPZ files have strange format: "Hyperscape-specific rotation and color encoding (0x0C)"
 - Tested on Quest3 version:
