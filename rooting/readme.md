@@ -121,4 +121,12 @@ Set TARGET_POINTS to the point count printed by the raw capture script.
 Point count is only a filter: if two scans have the same count, load only the intended scan while capturing.
 
 
+Run:
+
+  python capture_decoded.py
+  
+Reload the target scan after the hook is active. This produces:
+
+- captures/native_decoded_arrays.npz
+- captures/native_decoded.ply
 
