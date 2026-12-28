@@ -78,7 +78,34 @@ For the version I inspected, the relevant arguments were:
 The script keeps capturing instead of stopping at the first model. 
 This matters because switching scenes can load a refresh scene before loading your actual scan.
 
+Run:
 
+ python capture_model.py
+
+Then switch away from your scan and reload it in the headset. Check the saved model names before choosing the file.
+
+My target was 735382942871737; 1205398514674441 was only the refresh scene.
+
+The target capture contained:
+
+* Compressed size:   9,854,615 bytes
+* Decompressed size: 25,040,912 bytes
+* SPZ version:       2
+* Points:            391,264
+* SH degree:         3
+* Fractional bits:   12
+* Flags:             0x0C
+
+
+## 4. Convert the Hyperscape SPZ to standard PLY
+
+Download convert_hyperscape.py.
+
+This converter deliberately supports only to the layout I inspected: SPZ v2, SH degree 3, flags 0x0C. It rejects other layouts rather than guessing.
+
+It handles the axis-angle rotation encoding and the custom SH color conversion. The constants below preserve the float32 values used in the inspected decoder.
+
+PLY stores log-scales and opacity logits, so those values are not exponentiated or passed through sigmoid before writing.
 
 
 
