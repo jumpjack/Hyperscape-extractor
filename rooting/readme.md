@@ -107,5 +107,18 @@ It handles the axis-angle rotation encoding and the custom SH color conversion. 
 
 PLY stores log-scales and opacity logits, so those values are not exponentiated or passed through sigmoid before writing.
 
+##5 . Optional: capture the headset’s native decoded arrays
+
+To verify the converter, I also hooked:
+
+  _ZN10hyperscape3spz15unpackGaussiansERKNS0_15PackedGaussiansE
+
+The following script depends on the ARM64 return convention and native structure layout from the Hyperscape library I inspected. It is version-specific, not a general-purpose API.
+
+Download capture_decoded.py. 
+
+Set TARGET_POINTS to the point count printed by the raw capture script.
+Point count is only a filter: if two scans have the same count, load only the intended scan while capturing.
+
 
 
